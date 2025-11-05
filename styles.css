@@ -60,7 +60,7 @@ a {
   z-index: 2;
 }
 
-.preloader-bar {
+.progress-bar {
   position: absolute;
   top: 0;
   left: 0;
@@ -104,7 +104,8 @@ a {
   bottom: 5rem;
   left: 50%;
   transform: translateX(-50%);
-  width: 30%;
+  width: 85%;
+  max-width: 35ch;
   color: var(--light);
 }
 
@@ -125,6 +126,7 @@ a {
   width: 100%;
   height: 100svh;
   padding: 2rem;
+  display: flex;
   flex-direction: column;
   justify-content: flex-end;
   text-align: center;
@@ -149,6 +151,13 @@ a {
   will-change: transform;
 }
 
+@media (max-width: 1300px) {
+  h2 {
+    font-size: 6rem;
+    letter-spacing: 0;
+  }
+}
+
 @media (max-width: 1000px) {
   h2 {
     font-size: 2rem;
@@ -161,15 +170,17 @@ a {
     height: 10rem;
   }
 
-  .preloader-copy {
-    width: 80%;
-  }
-
   .preloader-header {
     transform: translateY(50svh);
   }
 
   .preloader-header a {
     font-size: 4rem;
+  }
+}
+
+@media (max-width: 400px) {
+  h2 {
+    font-size: 1.5rem;
   }
 }
