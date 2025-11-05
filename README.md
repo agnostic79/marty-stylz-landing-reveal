@@ -1,1 +1,3 @@
-# Martinez Landing Page Reveal
+# Marty Stylz Landing Page Reveal
+
+GSAP landing animation
